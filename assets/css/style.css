@@ -627,6 +627,9 @@ ul.pins[data-reveal].is-in{ opacity:1; transform:none; clip-path:none; }
   margin:clamp(50px,7vw,90px) 0 30px; text-align:center; user-select:none;
 }
 .foot__base{ display:flex; flex-wrap:wrap; gap:14px 30px; justify-content:space-between; border-top:1px solid rgba(241,237,228,.12); padding-top:22px; font-family:var(--mono); font-size:10px; letter-spacing:.14em; color:rgba(241,237,228,.42); }
+/* credit wraps to its own line: keep it right-aligned and above the fixed stage read-out, clear of its label */
+.foot__credit{ position:relative; z-index:51; margin-left:auto; }
+.foot__credit a:hover{ color:var(--amber); }
 .foot__vertical{
   position:absolute; right:calc(max(22px,4.5vw) - 4px); top:60px;
   writing-mode:vertical-rl; font-family:var(--mono); font-size:9.5px; letter-spacing:.2em;
@@ -686,6 +689,7 @@ ul.pins[data-reveal].is-in{ opacity:1; transform:none; clip-path:none; }
   .hgal__track{ height:320vh; }
   .vcard{ width:70vw; } .vcard--wide{ width:82vw; }
   .foot__base{ flex-direction:column; gap:8px; }
+  .foot__credit{ margin-left:0; }
   .ridge svg{ height:clamp(200px,54vw,260px); }
   .pin b{ font-size:.76rem; }
   .pin i{ font-size:8.5px; letter-spacing:.1em; }
